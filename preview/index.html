@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Homepage Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, local, trustworthy small-business site
+   IDEA: the shop-front sign + appointment card of the business itself
+   PICTURE: a large illustrated scene of the trade (car, chair, treatment bed, spray bottle, desk)
+   COLOUR/TYPE: niche palette set by script; Fraunces titles + Inter body
+   LAYOUT: preview ribbon, nav, hero with booking card, services, how-to-book, contact, footer */
+:root{color-scheme:light;--bg:#fbfaf7;--ink:#17202a;--mute:#5b6773;--a:#0f6e6e;--a2:#e8f3f1;--acc:#f2a541;--card:#fff;--line:#e6e2da}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;margin:0;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.ribbon{background:#17202a;color:#fff;font-size:13px;text-align:center;padding:9px 14px}
+.ribbon b{color:var(--acc)}
+nav{background:var(--card);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:68px;flex-wrap:wrap;padding-block:8px}
+.brand{font-family:Fraunces,serif;font-weight:700;font-size:21px;color:var(--a)}
+.links{display:flex;gap:18px;flex-wrap:wrap;font-size:15px;color:var(--mute)}
+.links a{text-decoration:none}
+.btn{display:inline-block;background:var(--a);color:#fff;border:0;border-radius:12px;padding:12px 18px;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer;min-height:44px}
+.btn.alt{background:transparent;color:var(--a);border:2px solid var(--a)}
+</style>
+<div id="land" style="display:none"></div>
+<div id="site">
+<div class="ribbon" id="ribbon">Homepage preview by <b>Pipwise Labs</b></div>
+<nav><div class="wrap"><div class="brand" id="brand">Your Business</div><div class="links"><a href="#" onclick="go('svc');return false">Services</a><a href="#" onclick="go('how');return false">How to book</a><a href="#" onclick="go('contact');return false">Contact</a></div><a class="btn" href="#" onclick="go('book');return false" id="navcta">Book online</a></div></nav>
+
+<style>
+.hero{background:var(--a2)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(30px,5vw,70px)}
+.kicker{color:var(--a);font-weight:700;font-size:14px;margin-bottom:12px}
+.hero h1{font-size:clamp(34px,5vw,54px);margin-bottom:16px}
+.hero p{color:var(--mute);font-size:17px;max-width:540px;margin:0 0 22px}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:30px;padding:7px 14px;font-size:14px;color:var(--mute)}
+.scene{position:relative;aspect-ratio:1/0.9;border-radius:28px;overflow:hidden;background:linear-gradient(160deg,var(--a) 0%,#0b2b33 100%)}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<section class="hero"><div class="wrap">
+  <div><div class="kicker" id="kicker"></div><h1 id="h1"></h1><p id="lede"></p>
+    <a class="btn" href="#" onclick="go('book');return false">Book in 30 seconds</a> <a class="btn alt" href="#" onclick="go('contact');return false">Call or WhatsApp</a>
+    <div class="facts" id="facts"></div></div>
+  <div class="scene" id="scene"></div>
+</div></section>
+
+<style>
+.band{padding:clamp(32px,5vw,70px) 0}
+.band h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:8px}
+.sub{color:var(--mute);max-width:640px;margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.svc h3{font-size:20px;margin-bottom:6px}
+.svc p{color:var(--mute);font-size:15px;margin:0 0 10px}
+.svc .row{display:flex;justify-content:space-between;font-size:14px;color:var(--a);font-weight:600}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+</style>
+<section class="band" id="svc"><div class="wrap"><h2>Services</h2><p class="sub" id="svcsub"></p><div class="grid" id="svcgrid"></div><p class="note">Sample services and prices: we'd use yours.</p></div></section>
+
+<style>
+.bookwrap{background:var(--a);color:#fff}
+.bookwrap .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(20px,4vw,50px);align-items:start}
+.bookwrap h2{color:#fff}
+.bookwrap .sub{color:rgba(255,255,255,.8)}
+.bk{background:#fff;color:var(--ink);border-radius:20px;padding:20px}
+.bk label{display:block;font-size:13px;color:var(--mute);margin:12px 0 6px;font-weight:600}
+.bk select{width:100%;font:16px Inter,sans-serif;padding:11px;border:1px solid var(--line);border-radius:10px;background:#fff;min-height:44px}
+.days,.slots{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:14px;cursor:pointer;background:#fff;min-height:44px;font-family:Inter,sans-serif}
+.chip.on{background:var(--a);color:#fff;border-color:var(--a)}
+.done{display:none;margin-top:14px;background:var(--a2);border-radius:12px;padding:12px;font-size:15px}
+@media(max-width:760px){.bookwrap .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band bookwrap" id="book"><div class="wrap">
+  <div><h2>Book online, any time</h2><p class="sub">Customers pick a service and a time themselves, get a confirmation straight away and a reminder before the appointment. No phone tag.</p>
+  <ul style="padding-left:18px;margin:0;color:rgba(255,255,255,.9)"><li>Instant confirmation by email or SMS</li><li>Automatic reminder the day before</li><li>You see every booking in one calendar</li></ul></div>
+  <div class="bk">
+    <label for="bsvc">Service</label><select id="bsvc"></select>
+    <label>Day</label><div class="days" id="days"></div>
+    <label>Time</label><div class="slots" id="slots"></div>
+    <div style="margin-top:16px"><button class="btn" onclick="confirmBk()">Confirm booking</button></div>
+    <div class="done" id="done"></div>
+  </div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.step{border-left:4px solid var(--acc);padding:4px 0 4px 16px}
+.step b{display:block;font-size:17px;margin-bottom:4px}
+.step span{color:var(--mute);font-size:15px}
+</style>
+<section class="band" id="how"><div class="wrap"><h2>How it works</h2><p class="sub" id="howsub"></p><div class="steps" id="steps"></div></div></section>
+
+<style>
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cbox{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.cbox p{margin:6px 0;color:var(--mute)}
+.cbox b{color:var(--ink)}
+.chat{background:#17202a;color:#fff;border-radius:18px;padding:18px;font-size:14px}
+.chat .m{background:rgba(255,255,255,.08);border-radius:12px;padding:9px 12px;margin:8px 0;max-width:85%}
+.chat .me{background:var(--a);margin-left:auto}
+@media(max-width:760px){.contact .wrap{grid-template-columns:1fr}}
+footer{background:#17202a;color:rgba(255,255,255,.7);font-size:13px;padding:22px 0}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <div class="cbox"><h2 style="font-size:28px;margin-bottom:10px">Get in touch</h2><div id="cdetails"></div></div>
+  <div class="chat" aria-label="Sample AI assistant chat"><b>24/7 assistant (included)</b><div id="chat"></div><div style="opacity:.6;font-size:12px;margin-top:6px">Sample conversation.</div></div>
+</div></section>
+<footer><div class="wrap" id="foot"></div></footer>
+</div>
+
+<script>
+{
+const N={
+ physio:{a:'#0f6e6e',a2:'#e6f2f0',acc:'#f2a541',kick:'Chartered physiotherapy',h:n=>`Move without pain again at ${n}`,lede:t=>`Assessment, treatment and a clear recovery plan${t?' in '+t:''}. Book your first appointment online in under a minute.`,facts:['Chartered physiotherapists','Same-week appointments','Insurance receipts'],
+  svc:[['Initial assessment','Full assessment, diagnosis and a treatment plan.','45 min','€70'],['Follow-up treatment','Hands-on treatment and exercise progression.','30 min','€60'],['Sports injury clinic','Return-to-sport programmes for runners and players.','45 min','€70'],['Back & neck pain','Targeted treatment for desk and posture pain.','30 min','€60']],
+  steps:[['Book online','Pick a time that suits you, day or night.'],['Get assessed','We find the cause, not just the symptom.'],['Recover','Follow your plan, with reminders for each session.']],
+  chat:[['Do you take VHI receipts?',0],['Yes. We give receipts for every session, which you can claim back from your health insurer. Would you like to book an assessment?',1],['Thursday evening?',0],['Thursday 6:30 PM is free. Shall I book it?',1]],scene:'physio'},
+ driving:{a:'#1f4fd1',a2:'#e9eefc',acc:'#ffcc33',kick:'Driving lessons',h:n=>`Pass your test with ${n}`,lede:t=>`Patient, qualified instruction${t?' in '+t:''}. See prices, check free slots and book your next lesson online.`,facts:['Manual & automatic','Nervous learners welcome','Pre-test lessons'],
+  svc:[['First lesson','Meet your instructor and start with the basics.','1 hour','€40'],['Lesson block of 10','Save on a full course of lessons.','10 hours','€380'],['Pre-test lesson','Test-route practice the day before your test.','1.5 hours','€60'],['Car hire for test','Sit your test in the car you learned in.','2 hours','€80']],
+  steps:[['Pick a slot','See real availability and book in seconds.'],['Get reminders','A text the day before, so you never miss a lesson.'],['Track progress','Your lessons and skills in one place until test day.']],
+  chat:[['How many lessons will I need?',0],['Most learners take 12 to 20 lessons, depending on experience. Your instructor will give you a better idea after the first one. Want to book it?',1],['Yes, Saturday morning',0],['Saturday 10:00 is free. Shall I book it?',1]],scene:'driving'},
+ barber:{a:'#1b1b1b',a2:'#f3efe7',acc:'#c8933a',kick:'Barbershop',h:n=>`Sharp cuts at ${n}`,lede:t=>`Fades, beard trims and classic cuts${t?' in '+t:''}. Walk in, or book your chair online and skip the wait.`,facts:['Walk-ins welcome','Book same-day slots','Card & cash'],
+  svc:[['Haircut','Scissor or clipper cut, styled to finish.','30 min','£18'],['Skin fade','Clean fade with detailed line-up.','40 min','£22'],['Beard trim','Shape, line-up and hot towel.','20 min','£12'],['Cut + beard','The full works.','50 min','£28']],
+  steps:[['Pick a barber and time','See free chairs live, today and this week.'],['Get a reminder','A text an hour before your cut.'],['Walk straight in','No waiting, your chair is ready.']],
+  chat:[['Any slots today?',0],['Yes, 4:20 PM and 5:40 PM are free today. Which one suits you?',1],['4:20',0],['Booked for 4:20 PM. See you then!',1]],scene:'barber'},
+ cleaning:{a:'#0b7a4b',a2:'#e8f5ee',acc:'#7fd3ff',kick:'Home & office cleaning',h:n=>`A spotless home, booked in a minute with ${n}`,lede:t=>`Regular, deep and end-of-tenancy cleans${t?' across '+t:''}. Get an instant price and book online.`,facts:['Instant online quote','Vetted cleaners','Same-day available'],
+  svc:[['Regular clean','Weekly or fortnightly visits.','from 2 hrs','€25/hr'],['Deep clean','Top to bottom, inside cupboards and appliances.','from 4 hrs','€150'],['End of tenancy','Deposit-ready clean for tenants and landlords.','from 5 hrs','€220'],['Office cleaning','Before or after hours.','flexible','Quote']],
+  steps:[['Get an instant price','Choose rooms and type of clean.'],['Pick a date','See real availability.'],['Relax','We confirm, remind you and turn up on time.']],
+  chat:[['How much for a 3-bed deep clean?',0],['A 3-bed deep clean is usually €180 to €220, depending on condition. Want me to check Friday?',1],['Friday please',0],['Friday 9 AM is free. Shall I book it?',1]],scene:'cleaning'},
+ tutor:{a:'#6a2fb5',a2:'#f1ebfa',acc:'#ffb000',kick:'1:1 tuition',h:n=>`Learn with confidence at ${n}`,lede:t=>`Patient one-to-one sessions online${t?' and in '+t:''}. Pick a time, pay securely and get your session link automatically.`,facts:['Online via Zoom','Additional needs supported','Flexible times'],
+  svc:[['Single session','One-to-one, tailored to you.','60 min','£35'],['Block of 5','Weekly sessions at a lower rate.','5 × 60 min','£160'],['Exam crash course','Focused practice before the test.','3 × 60 min','£99'],['Free intro call','Meet your tutor first.','15 min','Free']],
+  steps:[['Book a time','Choose from live availability.'],['Get your link','Zoom link and reminder sent automatically.'],['Learn','Track progress session by session.']],
+  chat:[['Do you help learners with dyslexia?',0],['Yes. Sessions are paced to the learner, with visual explanations and extra practice. Would you like a free intro call?',1],['Yes please',0],['Tuesday 5 PM is free. Shall I book it?',1]],scene:'tutor'},
+ dental:{a:'#0a5a8c',a2:'#e8f2fa',acc:'#5cc8b8',kick:'Family dentistry',h:n=>`Gentle dental care for the whole family at ${n}`,lede:t=>`Check-ups, cleanings and treatment${t?' in '+t:''}. Request or book your visit online, any time.`,facts:['New patients welcome','Family appointments','Most insurance accepted'],
+  svc:[['Check-up & clean','Exam, X-rays as needed and hygiene clean.','60 min','$'],['Children\'s visit','Friendly first visits for kids.','30 min','$'],['Whitening','In-office or take-home options.','60 min','$'],['Emergency visit','Same-day care for pain.','30 min','$']],
+  steps:[['Book online','Choose a time that suits your family.'],['Get reminders','Text and email before each visit.'],['Smile','Easy rebooking for your next check-up.']],
+  chat:[['Are you taking new patients?',0],['Yes, we welcome new patients. Would you like to book a check-up and clean?',1],['Next week please',0],['Tuesday 9:30 AM is open. Shall I book it?',1]],scene:'dental'}
+};
+const B={
+ 'portobello':{n:'Portobello Physiotherapy',t:'Dublin 8',k:'physio',ph:'',em:'info@portobellophysio.ie',addr:'Portobello, Dublin 8'},
+ 'living-health':{n:'Living Health Physiotherapy',t:'Mitchelstown',k:'physio',ph:'025 52050',em:'physiotherapy@livinghealth.ie',addr:'Mitchelstown, Co. Cork'},
+ 'bansda':{n:'Bansda Physiotherapy',t:'Clontarf',k:'physio',ph:'WhatsApp 087 219 6938',em:'bansdaphysio.ie@gmail.com',addr:'Clontarf, Dublin 3'},
+ 'murphys':{n:"Murphy's Driving School",t:'',k:'driving',ph:'089 616 3769 (call or WhatsApp)',em:'Murphysdrivingschooll@gmail.com',addr:''},
+ 'lough-ree':{n:'Lough Ree Driving School',t:'Longford',k:'driving',ph:'086 803 1133',em:'loughreedrivingschool@gmail.com',addr:'Lanesborough, Co. Longford'},
+ 'kevin-lee':{n:'Kevin Lee Driving School',t:'',k:'driving',ph:'07709 530894',em:'kevinleesom@gmail.com',addr:'',cur:'£'},
+ 'learn-driving-uk':{n:'Learn Driving UK',t:'',k:'driving',ph:'07480 773123',em:'info@learndrivinguk.co.uk',addr:'',cur:'£'},
+ 'hairlist':{n:'Hairlist Barbers',t:'Manchester',k:'barber',ph:'Walk-ins welcome',em:'adekanmbiadekanmbi5@gmail.com',addr:'Manchester'},
+ 'magica-maids':{n:'Magica Maids',t:'Dublin',k:'cleaning',ph:'',em:'admin@magicamaids.com',addr:'Dublin'},
+ 'theory-test-explained':{n:'Theory Test Explained',t:'Sevenoaks',k:'tutor',ph:'0800 118 5032',em:'team@theorytestexplained.co.uk',addr:'Sevenoaks, Kent'},
+ 'indian-ripple':{n:'Indian Ripple Dental',t:'Beavercreek, Ohio',k:'dental',ph:'(937) 427-1749',em:'frontdesk@indianrippledental.com',addr:'Beavercreek, OH'}
+};
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const SC={
+ physio:`<circle cx="330" cy="110" r="46" fill="#fff" opacity=".12"/><rect x="60" y="250" width="290" height="26" rx="10" fill="#fff" opacity=".9"/><rect x="80" y="276" width="10" height="60" fill="#fff" opacity=".7"/><rect x="320" y="276" width="10" height="60" fill="#fff" opacity=".7"/><circle cx="110" cy="222" r="22" fill="#ffd9b8"/><rect x="128" y="214" width="160" height="34" rx="16" fill="var(--acc)"/><circle cx="290" cy="150" r="20" fill="#ffd9b8"/><rect x="276" y="168" width="30" height="80" rx="12" fill="#fff"/><path d="M284 190 L230 222" stroke="#ffd9b8" stroke-width="12" stroke-linecap="round"/>`,
+ driving:`<rect x="0" y="270" width="400" height="90" fill="#0b1b3a" opacity=".5"/><rect x="0" y="312" width="400" height="6" fill="#fff" opacity=".5" stroke-dasharray="30 20"/><path d="M80 250 Q110 190 170 186 L250 186 Q300 190 330 250 Z" fill="#fff"/><rect x="60" y="240" width="290" height="44" rx="18" fill="var(--acc)"/><circle cx="120" cy="288" r="24" fill="#17202a"/><circle cx="290" cy="288" r="24" fill="#17202a"/><circle cx="120" cy="288" r="9" fill="#ccc"/><circle cx="290" cy="288" r="9" fill="#ccc"/><rect x="188" y="196" width="60" height="30" rx="6" fill="var(--a)" opacity=".5"/><rect x="176" y="248" width="56" height="22" rx="4" fill="#e23b3b"/><text x="204" y="265" font-family="Inter" font-weight="800" font-size="16" fill="#fff" text-anchor="middle">L</text>`,
+ barber:`<rect x="300" y="60" width="26" height="150" rx="13" fill="#fff"/><path d="M300 80 L326 100 M300 110 L326 130 M300 140 L326 160 M300 170 L326 190" stroke="#e23b3b" stroke-width="8"/><rect x="110" y="140" width="130" height="90" rx="20" fill="var(--acc)"/><rect x="96" y="220" width="158" height="24" rx="10" fill="#fff" opacity=".9"/><rect x="165" y="244" width="20" height="60" fill="#fff" opacity=".7"/><rect x="120" y="300" width="110" height="14" rx="7" fill="#fff" opacity=".7"/><rect x="120" y="96" width="110" height="56" rx="18" fill="#fff" opacity=".85"/>`,
+ cleaning:`<circle cx="320" cy="90" r="30" fill="#fff" opacity=".2"/><circle cx="280" cy="140" r="16" fill="#fff" opacity=".2"/><rect x="150" y="150" width="110" height="170" rx="26" fill="#fff"/><rect x="170" y="110" width="50" height="50" rx="8" fill="var(--acc)"/><path d="M220 120 L270 108 L270 124 Z" fill="var(--acc)"/><rect x="165" y="210" width="80" height="60" rx="10" fill="var(--a)" opacity=".25"/><circle cx="300" cy="200" r="8" fill="#fff" opacity=".6"/><circle cx="318" cy="180" r="5" fill="#fff" opacity=".6"/>`,
+ tutor:`<rect x="70" y="120" width="260" height="160" rx="16" fill="#fff"/><rect x="86" y="136" width="228" height="120" rx="8" fill="var(--a)" opacity=".2"/><circle cx="200" cy="186" r="26" fill="#ffd9b8"/><rect x="170" y="212" width="60" height="44" rx="18" fill="var(--acc)"/><rect x="40" y="280" width="320" height="16" rx="8" fill="#fff" opacity=".85"/>`,
+ dental:`<path d="M140 120 Q200 90 260 120 Q290 140 270 210 Q258 300 236 300 Q220 300 212 240 Q200 220 188 240 Q180 300 164 300 Q142 300 130 210 Q110 140 140 120 Z" fill="#fff"/><circle cx="300" cy="100" r="10" fill="#fff" opacity=".7"/><circle cx="320" cy="130" r="6" fill="var(--acc)"/>`
+};
+function render(){
+  const slug=(location.hash||'').replace('#','');
+  const b=B[slug];
+  if(!b){
+    $('site').style.display='none';const L=$('land');L.style.display='block';
+    const nm={physio:'Physiotherapy',driving:'Driving school',barber:'Barbershop',cleaning:'Cleaning',tutor:'Tuition',dental:'Dental'};
+    L.innerHTML='<div style="max-width:760px;margin:0 auto;padding:clamp(28px,6vw,64px) max(5vw,16px)"><h1 style="font-size:clamp(34px,6vw,48px);margin-bottom:12px">Pipwise Labs previews</h1><p style="color:#5b6773;margin:0 0 24px">Each local business we contact gets a free homepage preview made just for them. Pick one to open it.</p><div style="display:grid;gap:10px">'+Object.entries(B).map(([s,x])=>'<a href="#'+s+'" style="display:flex;justify-content:space-between;gap:12px;align-items:center;background:#fff;border:1px solid #e6e2da;border-radius:14px;padding:14px 16px;text-decoration:none;min-height:44px"><span><b style="display:block">'+esc(x.n)+'</b><span style="color:#5b6773;font-size:14px">'+esc(nm[x.k])+(x.t?' · '+esc(x.t):'')+'</span></span><span style="color:#0f6e6e;font-weight:600;white-space:nowrap">Open →</span></a>').join('')+'</div><p style="color:#5b6773;font-size:13px;margin-top:22px">Pipwise Labs builds websites, online booking and AI assistants for small businesses.</p></div>';
+    document.title='Pipwise Labs previews';window.scrollTo(0,0);return}
+  $('land').style.display='none';$('site').style.display='block';window.scrollTo(0,0);
+  const k=N[b.k],cur=b.cur||null,r=document.documentElement.style;
+  r.setProperty('--a',k.a);r.setProperty('--a2',k.a2);r.setProperty('--acc',k.acc);
+  document.title=b.n+' · Preview';
+  $('ribbon').innerHTML='Free homepage preview made for <b>'+esc(b.n)+'</b> by Pipwise Labs. Not live yet.';
+  $('brand').textContent=b.n;$('kicker').textContent=k.kick+(b.t?' · '+b.t:'');
+  $('h1').textContent=k.h(b.n);$('lede').textContent=k.lede(b.t);
+  $('facts').innerHTML=k.facts.map(f=>'<span class="fact">'+esc(f)+'</span>').join('');
+  $('scene').innerHTML='<svg viewBox="0 0 400 360" preserveAspectRatio="xMidYMid slice"><circle cx="70" cy="70" r="120" fill="#fff" opacity=".06"/>'+SC[k.scene]+'</svg>';
+  const px=p=>cur?p.replace('€',cur):p;
+  $('svcsub').textContent='What '+b.n+' offers, with clear prices so customers know what to expect before they book.';
+  $('svcgrid').innerHTML=k.svc.map(s=>'<div class="svc"><h3>'+esc(s[0])+'</h3><p>'+esc(s[1])+'</p><div class="row"><span>'+esc(s[2])+'</span><span>'+esc(px(s[3]))+'</span></div></div>').join('');
+  $('bsvc').innerHTML=k.svc.map(s=>'<option>'+esc(s[0])+'</option>').join('');
+  const d=new Date(),days=[];for(let i=1;i<=5;i++){const x=new Date(d);x.setDate(d.getDate()+i);days.push(x.toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short'}))}
+  $('days').innerHTML=days.map((x,i)=>'<button class="chip'+(i?'':' on')+'" data-g="d">'+esc(x)+'</button>').join('');
+  $('slots').innerHTML=['9:00','10:30','12:00','14:30','16:00','17:30'].map((x,i)=>'<button class="chip'+(i==1?' on':'')+'" data-g="s">'+x+'</button>').join('');
+  $('howsub').textContent='Booking with '+b.n+' takes three simple steps.';
+  $('steps').innerHTML=k.steps.map(s=>'<div class="step"><b>'+esc(s[0])+'</b><span>'+esc(s[1])+'</span></div>').join('');
+  $('cdetails').innerHTML=(b.ph?'<p><b>Phone:</b> '+esc(b.ph)+'</p>':'')+(b.em?'<p><b>Email:</b> '+esc(b.em)+'</p>':'')+(b.addr?'<p><b>Find us:</b> '+esc(b.addr)+'</p>':'')+'<p style="margin-top:14px"><a class="btn" href="#" onclick="go(\'book\');return false">Book online</a></p>';
+  $('chat').innerHTML=k.chat.map(c=>'<div class="m'+(c[1]?'':' me')+'">'+esc(c[0])+'</div>').join('');
+  $('foot').innerHTML='© '+new Date().getFullYear()+' '+esc(b.n)+' · Website, booking and assistant by Pipwise Labs. This is a preview: prices and services shown are examples.';
+  $('done').style.display='none';
+}
+document.addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;e.preventDefault();c.parentElement.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on')});
+window.go=id=>{const el=$(id);if(el)el.scrollIntoView({behavior:'smooth'})};
+window.confirmBk=()=>{const dd=document.querySelector('#days .on'),ss=document.querySelector('#slots .on');const o=$('done');o.style.display='block';o.textContent='Booked: '+$('bsvc').value+', '+(dd?dd.textContent:'')+' at '+(ss?ss.textContent:'')+'. A confirmation and reminder would be sent automatically. (Demo)'};
+window.addEventListener('hashchange',render);render();
+}
+</script>
+</body></html>
