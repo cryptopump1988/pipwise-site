@@ -3,132 +3,272 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pipwise Labs · Websites, apps and AI agents for small businesses</title>
-<meta name="description" content="Pipwise Labs builds websites, booking systems, AI receptionists, automations and custom apps for small businesses in the US, UK and Europe. Fixed prices, fast delivery.">
+<title>Pipwise Labs · Websites, online booking and AI receptionists for local businesses</title>
+<meta name="description" content="Pipwise Labs builds fast websites, online booking, AI receptionists and automations for clinics, salons, trades and local businesses in the US, UK, Ireland and Europe. Live in about a week, 3 months of care included.">
+<meta property="og:title" content="Pipwise Labs · Your business, taking bookings while you work">
+<meta property="og:description" content="Websites, online booking and AI receptionists for local businesses. See a free homepage preview before you pay anything.">
+<meta property="og:image" content="https://pipwise.store/img/ai-receptionist.jpg">
+<meta property="og:url" content="https://pipwise.store/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M20 34v-4M28 40V24M36 44V20M44 36v-8' stroke='white' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
-:root{--bg:#0a0e14;--panel:#121a25;--line:#223042;--ink:#e8edf3;--mute:#9aa8b8;--gold:#d9b45a;--green:#7ee2a8}
+:root{--bg:#0b0a14;--bg2:#100e1d;--panel:#15122a;--line:#272246;--ink:#f1effa;--mute:#a7a2c3;--v:#8b5cf6;--p:#ec4899;--g:linear-gradient(135deg,#8b5cf6,#ec4899);--ok:#5eead4}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:hidden}
 a{color:inherit}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-header{position:sticky;top:0;z-index:5;background:rgba(10,14,20,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-weight:800;letter-spacing:3px;color:var(--gold);font-size:17px;text-decoration:none}
-nav a{color:var(--mute);text-decoration:none;margin-left:22px;font-size:15px}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.grad{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+header{position:sticky;top:0;z-index:20;background:rgba(11,10,20,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.5px;text-decoration:none;font-size:18px}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--g);display:inline-flex;align-items:center;justify-content:center}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:var(--mute);text-decoration:none;font-size:15px}
 nav a:hover{color:var(--ink)}
-.btn{display:inline-block;background:var(--gold);color:#111;font-weight:700;padding:13px 22px;border-radius:10px;text-decoration:none}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.hero{padding:96px 0 64px;background:radial-gradient(900px 500px at 80% 0%,#16202e,transparent)}
-.eyebrow{color:var(--gold);font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase}
-h1{font-size:clamp(34px,5.4vw,60px);line-height:1.07;margin:14px 0 20px;max-width:860px}
-.lead{font-size:19px;color:var(--mute);max-width:700px}
-.cta{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
-.chips{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px}
-.chip{border:1px solid var(--line);border-radius:30px;padding:7px 14px;color:var(--mute);font-size:14px}
-section{padding:72px 0;border-top:1px solid var(--line)}
-h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:12px}
-.sub{color:var(--mute);max-width:700px;margin-bottom:36px}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
-.card h3{font-size:18px;margin-bottom:8px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--g);color:#fff;font-weight:700;padding:13px 22px;border-radius:12px;text-decoration:none;border:0;cursor:pointer;font-size:15px;box-shadow:0 10px 30px -10px rgba(236,72,153,.6)}
+.btn.ghost{background:transparent;border:1px solid var(--line);box-shadow:none}
+.btn.sm{padding:9px 16px;font-size:14px}
+.hero{position:relative;padding:80px 0 40px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-200px -100px auto auto;width:900px;height:700px;background:radial-gradient(closest-side,rgba(139,92,246,.35),transparent);pointer-events:none}
+.hero:after{content:"";position:absolute;left:-200px;top:200px;width:600px;height:600px;background:radial-gradient(closest-side,rgba(236,72,153,.18),transparent);pointer-events:none}
+.hero .hg{position:relative;display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+.eyebrow{display:inline-block;color:#e9d5ff;font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;border:1px solid var(--line);background:rgba(139,92,246,.12);padding:6px 12px;border-radius:30px}
+h1{font-size:clamp(36px,5vw,58px);line-height:1.05;margin:18px 0 18px;letter-spacing:-1px}
+.lead{font-size:19px;color:var(--mute);max-width:560px}
+.cta{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+.hero-img{border-radius:22px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.7),0 0 0 1px var(--line);}
+.trust{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px}
+.trust div{border:1px solid var(--line);background:var(--bg2);border-radius:14px;padding:16px 18px}
+.trust b{display:block;font-size:18px}.trust span{color:var(--mute);font-size:14px}
+section{padding:84px 0}
+.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.1;letter-spacing:-.5px;margin-bottom:12px}
+.sub{color:var(--mute);max-width:680px;margin-bottom:34px;font-size:17px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.filters button{background:transparent;color:var(--mute);border:1px solid var(--line);border-radius:30px;padding:8px 15px;font:600 14px Inter,sans-serif;cursor:pointer}
+.filters button.on{background:var(--ink);color:#111;border-color:var(--ink)}
+.work{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.proj{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .25s,box-shadow .25s;text-decoration:none;display:flex;flex-direction:column}
+.proj:hover{transform:translateY(-4px);box-shadow:0 30px 60px -30px rgba(139,92,246,.6)}
+.proj .im{aspect-ratio:1600/1040;overflow:hidden;background:#1b1733}
+.proj .im img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.proj:hover .im img{transform:scale(1.03)}
+.proj .tx{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.proj .tag{font-size:12px;font-weight:700;color:#e9d5ff;text-transform:uppercase;letter-spacing:1px}
+.proj h3{font-size:20px}
+.proj p{color:var(--mute);font-size:15px}
+.feat{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.feat span{font-size:12.5px;border:1px solid var(--line);border-radius:20px;padding:3px 10px;color:#d8d4ef}
+.proj .go{margin-top:auto;padding-top:10px;font-weight:700;font-size:15px}
+.proj .go b{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.proj.big{grid-column:1/-1;flex-direction:row}
+.proj.big .im{flex:1.4;aspect-ratio:auto}
+.proj.big .tx{flex:1;padding:32px;justify-content:center}
+.proj.big h3{font-size:26px}
+.note{color:var(--mute);font-size:13.5px;margin-top:18px}
+.grid4{display:grid;gap:18px;grid-template-columns:repeat(4,1fr)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card .ic{width:44px;height:44px;border-radius:12px;background:rgba(139,92,246,.16);display:flex;align-items:center;justify-content:center;margin-bottom:14px;font-size:22px}
+.card h3{font-size:18px;margin-bottom:6px}
 .card p{color:var(--mute);font-size:15px}
-.price{font-size:32px;font-weight:800;margin:6px 0 2px}
-.price small{font-size:14px;color:var(--mute);font-weight:500}
-.card ul{list-style:none;margin-top:14px}
-.card li{color:var(--mute);font-size:15px;padding:6px 0 6px 22px;position:relative;border-top:1px solid rgba(255,255,255,.04)}
-.card li:before{content:"✓";position:absolute;left:0;color:var(--green)}
-.card.feat{border-color:var(--gold)}
-.tag{display:inline-block;font-size:12px;font-weight:700;color:#111;background:var(--gold);padding:3px 9px;border-radius:20px;margin-bottom:10px}
-.work{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
-.work .card{padding:0;overflow:hidden}
-.work img{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
-.work .txt{padding:20px 22px}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+.calc .card{padding:28px}
+.fld{margin-bottom:20px}
+.fld label{display:flex;justify-content:space-between;font-weight:600;margin-bottom:8px}
+.fld label b{color:#e9d5ff}
+input[type=range]{width:100%;accent-color:#ec4899}
+.result{background:linear-gradient(160deg,#2a1454,#3a1240);border:1px solid #4b2a7a;display:flex;flex-direction:column;justify-content:center}
+.result .big{font-size:clamp(40px,5vw,60px);font-weight:800;line-height:1;margin:10px 0}
+.result p{color:#d9cdf3}
 .steps{counter-reset:s}
-.steps .card{position:relative;padding-top:56px}
-.steps .card:before{counter-increment:s;content:counter(s);position:absolute;top:20px;left:24px;width:26px;height:26px;border-radius:50%;background:var(--gold);color:#111;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
-.offer{background:linear-gradient(135deg,#1a2230,#121a25);border:1px solid var(--gold);border-radius:18px;padding:36px;display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:center}
-details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:12px}
+.steps .card{position:relative;padding-top:60px}
+.steps .card:before{counter-increment:s;content:counter(s);position:absolute;top:22px;left:24px;width:28px;height:28px;border-radius:50%;background:var(--g);color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.cur{display:inline-flex;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:24px}
+.cur button{background:transparent;border:0;color:var(--mute);padding:9px 16px;font:600 14px Inter,sans-serif;cursor:pointer}
+.cur button.on{background:var(--ink);color:#111}
+.prices{display:grid;gap:18px;grid-template-columns:repeat(4,1fr)}
+.price{font-size:34px;font-weight:800;margin:8px 0 2px;letter-spacing:-.5px}
+.price small{font-size:14px;color:var(--mute);font-weight:500}
+.prices ul{list-style:none;margin-top:14px}
+.prices li{color:var(--mute);font-size:14.5px;padding:7px 0 7px 22px;position:relative;border-top:1px solid rgba(255,255,255,.05)}
+.prices li:before{content:"✓";position:absolute;left:0;color:var(--ok)}
+.card.pop{border:1px solid transparent;background:linear-gradient(var(--panel),var(--panel)) padding-box,var(--g) border-box}
+.pill{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--g);padding:3px 10px;border-radius:20px;margin-bottom:10px}
+.form{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;background:linear-gradient(135deg,#1d1438,#2b1030);border:1px solid #3d2a6b;border-radius:24px;padding:40px}
+.form input,.form textarea,.form select{width:100%;background:#0f0c1f;border:1px solid var(--line);color:var(--ink);border-radius:12px;padding:13px 14px;font:15px Inter,sans-serif;margin-bottom:12px}
+.form textarea{min-height:90px;resize:vertical}
+details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:12px}
 summary{cursor:pointer;font-weight:600}
 details p{color:var(--mute);margin-top:10px;font-size:15px}
-.contact{text-align:center}
-footer{padding:32px 0;color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
-@media(max-width:760px){nav a:not(.btn){display:none}.offer{grid-template-columns:1fr}}
+.side-offer{display:flex;align-items:center;justify-content:space-between;gap:20px;border:1px solid var(--line);border-radius:18px;padding:22px 26px;background:var(--bg2)}
+footer{padding:34px 0;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:980px){.hero .hg,.calc,.form{grid-template-columns:1fr}.grid4,.prices{grid-template-columns:repeat(2,1fr)}.trust{grid-template-columns:repeat(2,1fr)}.proj.big{flex-direction:column}}
+@media(max-width:680px){nav a:not(.btn){display:none}.work,.grid4,.prices{grid-template-columns:1fr}.form{padding:24px}.side-offer{flex-direction:column;align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><a class="logo" href="index.html">PIPWISE LABS</a><nav><a href="#services">Services</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="trading.html">For trading channels</a><a class="btn" style="padding:9px 16px;margin-left:22px" href="mailto:amitbakale@gmail.com?subject=Free%20homepage%20preview">Free preview</a></nav></div></header>
+<header><div class="wrap">
+<a class="logo" href="#"><i><svg width="18" height="18" viewBox="0 0 64 64"><path d="M14 36v-8M26 44V20M38 50V14M50 40V24" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg></i>Pipwise Labs</a>
+<nav><a href="#work">Work</a><a href="#services">Services</a><a href="#calc">Lost bookings</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a class="btn sm" href="#preview">Free preview</a></nav>
+</div></header>
 
-<div class="hero"><div class="wrap">
-<div class="eyebrow">Websites · Apps · AI agents</div>
-<h1>Your business, answering customers and taking bookings while you work.</h1>
-<p class="lead">Pipwise Labs builds fast websites, online booking, AI receptionists, automations and custom apps for small businesses in the US, UK and Europe. Fixed prices, delivered in days, not months, and everything runs on your own accounts.</p>
-<div class="cta"><a class="btn" href="mailto:amitbakale@gmail.com?subject=Free%20homepage%20preview">Get a free homepage preview</a><a class="btn ghost" href="#pricing">See pricing</a></div>
-<div class="chips"><span class="chip">Dental &amp; medical clinics</span><span class="chip">Physio &amp; wellness</span><span class="chip">Law firms</span><span class="chip">Plumbing, HVAC &amp; trades</span><span class="chip">Real estate</span><span class="chip">Coaches &amp; course creators</span><span class="chip">Trading communities</span></div>
-</div></div>
+<div class="hero"><div class="wrap hg">
+<div>
+<span class="eyebrow">Websites · Online booking · AI receptionists</span>
+<h1>Your business, <span class="grad">taking bookings</span> while you work.</h1>
+<p class="lead">We build fast websites, online booking and AI receptionists for clinics, salons, trades and local businesses in the US, UK, Ireland and Europe. Live in about a week, and everything runs on your own accounts.</p>
+<div class="cta"><a class="btn" href="#preview">Get a free homepage preview →</a><a class="btn ghost" href="#work">See our work</a></div>
+</div>
+<div class="hero-img"><img src="img/ai-receptionist.jpg" alt="Clinic dashboard and AI receptionist booking an appointment on WhatsApp" width="1600" height="1040"></div>
+</div>
+<div class="wrap"><div class="trust">
+<div><b>~7 days</b><span>from go-ahead to live</span></div>
+<div><b>3 months care</b><span>included with every build</span></div>
+<div><b>You own it</b><span>your domain, your accounts</span></div>
+<div><b>Free preview</b><span>see it before you pay</span></div>
+</div></div></div>
+
+<section id="work" class="alt"><div class="wrap">
+<h2>Sites and systems we build</h2>
+<p class="sub">Every example below is a working demo. Open one, tap “Book online” and try it the way your customers would.</p>
+<div class="filters" id="filters">
+<button class="on" data-f="all">All</button><button data-f="clinic">Clinics &amp; health</button><button data-f="beauty">Barbers &amp; beauty</button><button data-f="services">Home services</button><button data-f="edu">Lessons &amp; tutoring</button><button data-f="ai">AI receptionist</button>
+</div>
+<div class="work" id="work-grid">
+<a class="proj big reveal" data-c="ai clinic" href="preview/#smile-studio" target="_blank" rel="noopener">
+<div class="im"><img src="img/ai-receptionist.jpg" alt="Booking dashboard and WhatsApp AI receptionist" loading="lazy"></div>
+<div class="tx"><span class="tag">AI receptionist + dashboard</span><h3>Answers and books patients at 10:42 PM</h3><p>A 24/7 assistant on WhatsApp, website chat and SMS that answers questions from the clinic's own prices, books the slot, sends reminders and texts back missed calls. The owner sees everything in one dashboard each morning.</p><div class="feat"><span>WhatsApp + chat + SMS</span><span>Live booking</span><span>Missed-call text-back</span><span>Review requests</span></div><span class="go"><b>Try the demo clinic →</b></span></div></a>
+
+<a class="proj reveal" data-c="clinic" href="preview/#smile-studio" target="_blank" rel="noopener"><div class="im"><img src="img/dental-sm.jpg" srcset="img/dental-sm.jpg 800w, img/dental.jpg 1600w" sizes="(max-width:680px) 100vw, 560px" alt="Dental clinic website" loading="lazy"></div>
+<div class="tx"><span class="tag">Dental clinic</span><h3>Smile Studio Dental</h3><p>New-patient friendly homepage with prices, insurance info and 30-second online booking.</p><div class="feat"><span>Online booking</span><span>Mobile-first</span><span>Google-ready</span></div><span class="go"><b>Open live demo →</b></span></div></a>
+
+<a class="proj reveal" data-c="clinic" href="preview/#harbour-physio" target="_blank" rel="noopener"><div class="im"><img src="img/physio-sm.jpg" srcset="img/physio-sm.jpg 800w, img/physio.jpg 1600w" sizes="(max-width:680px) 100vw, 560px" alt="Physiotherapy clinic website" loading="lazy"></div>
+<div class="tx"><span class="tag">Physiotherapy</span><h3>Harbour Physio</h3><p>Treatments with clear prices, a booking calendar and an assistant for after-hours questions.</p><div class="feat"><span>Booking calendar</span><span>AI assistant</span><span>Reminders</span></div><span class="go"><b>Open live demo →</b></span></div></a>
+
+<a class="proj reveal" data-c="beauty" href="preview/#fade-factory" target="_blank" rel="noopener"><div class="im"><img src="img/barber-sm.jpg" srcset="img/barber-sm.jpg 800w, img/barber.jpg 1600w" sizes="(max-width:680px) 100vw, 560px" alt="Barbershop website" loading="lazy"></div>
+<div class="tx"><span class="tag">Barbershop</span><h3>Fade Factory Barbers</h3><p>Same-day chair booking so customers skip the wait, with walk-in info and price list.</p><div class="feat"><span>Same-day slots</span><span>Price list</span><span>WhatsApp</span></div><span class="go"><b>Open live demo →</b></span></div></a>
+
+<a class="proj reveal" data-c="edu" href="preview/#green-light" target="_blank" rel="noopener"><div class="im"><img src="img/driving-sm.jpg" srcset="img/driving-sm.jpg 800w, img/driving.jpg 1600w" sizes="(max-width:680px) 100vw, 560px" alt="Driving school website" loading="lazy"></div>
+<div class="tx"><span class="tag">Driving school</span><h3>Green Light Driving School</h3><p>Lesson packages, pass-rate highlights and learners picking their own slot in the evening.</p><div class="feat"><span>Lesson booking</span><span>Packages</span><span>Reminders</span></div><span class="go"><b>Open live demo →</b></span></div></a>
+
+<a class="proj reveal" data-c="services" href="preview/#sparkle-co" target="_blank" rel="noopener"><div class="im"><img src="img/cleaning-sm.jpg" srcset="img/cleaning-sm.jpg 800w, img/cleaning.jpg 1600w" sizes="(max-width:680px) 100vw, 560px" alt="Cleaning company website" loading="lazy"></div>
+<div class="tx"><span class="tag">Cleaning company</span><h3>Sparkle &amp; Co Cleaning</h3><p>Instant quote and booking instead of quoting every enquiry by hand over email.</p><div class="feat"><span>Instant quote</span><span>Booking</span><span>Automation</span></div><span class="go"><b>Open live demo →</b></span></div></a>
+
+<a class="proj reveal" data-c="edu" href="preview/#bright-minds" target="_blank" rel="noopener"><div class="im"><img src="img/tutor-sm.jpg" srcset="img/tutor-sm.jpg 800w, img/tutor.jpg 1600w" sizes="(max-width:680px) 100vw, 560px" alt="Tutoring website" loading="lazy"></div>
+<div class="tx"><span class="tag">Tutoring</span><h3>Bright Minds Tutoring</h3><p>1:1 and online sessions booked and paid in one place, with automatic reminders for parents.</p><div class="feat"><span>Session booking</span><span>Payments</span><span>Reminders</span></div><span class="go"><b>Open live demo →</b></span></div></a>
+</div>
+<p class="note">Demo businesses are examples we built to show the work; names, contact details and prices on them are made up. Want one like this for your business? <a href="#preview" style="color:#f0abfc">Get your free preview</a>.</p>
+</div></section>
 
 <section id="services"><div class="wrap">
 <h2>What we build</h2>
-<p class="sub">Four things that win small businesses more customers and give owners their evenings back.</p>
-<div class="grid">
-<div class="card"><h3>Websites that convert</h3><p>Mobile-first, fast, clear pricing and services, with booking and contact built in. Google Business Profile and basic SEO set up.</p></div>
-<div class="card"><h3>AI receptionist</h3><p>Answers website chat, WhatsApp and SMS 24/7 from your own services and prices, books appointments, and texts back missed calls within a minute.</p></div>
-<div class="card"><h3>Automations</h3><p>Enquiries into your CRM, quotes and invoices, reminders, review requests and follow-ups, all running without anyone pressing a button.</p></div>
-<div class="card"><h3>Custom web and mobile apps</h3><p>Client portals, booking systems, dashboards and Android or iOS apps, built around how your team actually works.</p></div>
+<p class="sub">Four things that win local businesses more customers and give owners their evenings back.</p>
+<div class="grid4">
+<div class="card reveal"><div class="ic">🌐</div><h3>Websites that convert</h3><p>Mobile-first, fast, clear services and prices, with booking and contact built in. Google Business Profile and basic SEO set up.</p></div>
+<div class="card reveal"><div class="ic">💬</div><h3>AI receptionist</h3><p>Answers chat, WhatsApp and SMS 24/7 from your own services and prices, books appointments and texts back missed calls within a minute.</p></div>
+<div class="card reveal"><div class="ic">⚙️</div><h3>Automations</h3><p>Enquiries into your CRM, quotes, invoices, reminders, review requests and follow-ups, running without anyone pressing a button.</p></div>
+<div class="card reveal"><div class="ic">📱</div><h3>Custom web &amp; mobile apps</h3><p>Client portals, booking systems, dashboards and Android or iOS apps, built around how your team actually works.</p></div>
 </div></div></section>
 
-<section id="work"><div class="wrap">
-<h2>Recent work</h2>
-<p class="sub">Products we have designed, built and run ourselves.</p>
-<div class="work">
-<div class="card"><img src="work_dashboard.jpg" alt="Real-time market dashboard"><div class="txt"><h3>Real-time data dashboard + Android app</h3><p>A live market terminal that updates every second from public data feeds, with statistical models, alerts to Telegram and a packaged Android app.</p></div></div>
-<div class="card"><img src="work_bot.jpg" alt="Telegram automation bot"><div class="txt"><h3>Community automation bot</h3><p>Join, payment, post-once-publish-everywhere and automatic status updates for a paid online community.</p></div></div>
-<div class="card"><img src="work_renew.jpg" alt="Self-serve renewals"><div class="txt"><h3>Self-serve subscriptions</h3><p>Renewal reminders, upgrades and cancellations handled by the customer, with expired access removed automatically.</p></div></div>
+<section id="calc" class="alt"><div class="wrap">
+<h2>How much are missed calls costing you?</h2>
+<p class="sub">Move the sliders to match your business. Most owners are surprised by the number.</p>
+<div class="calc">
+<div class="card">
+<div class="fld"><label>Calls or messages you miss per week <b id="v1">10</b></label><input type="range" id="r1" min="1" max="60" value="10"></div>
+<div class="fld"><label>Share of those who would have booked <b id="v2">40%</b></label><input type="range" id="r2" min="5" max="90" value="40"></div>
+<div class="fld"><label>Average value of one booking <b id="v3">$80</b></label><input type="range" id="r3" min="20" max="600" step="10" value="80"></div>
+<div class="fld" style="margin-bottom:0"><label>Currency</label><div class="cur" id="ccur" style="margin:0"><button class="on" data-c="$">USD</button><button data-c="£">GBP</button><button data-c="€">EUR</button></div></div>
 </div>
-<p class="sub" style="margin-top:28px">Also built: an automated lead-generation engine with a Google Sheets CRM, AI research pipelines for financial analysts, and narrated product videos. <a href="trading.html" style="color:var(--gold)">See the trading-channel demo →</a></p>
-</div></section>
-
-<section><div class="wrap">
-<div class="offer">
-<div><div class="eyebrow">Free, no obligation</div><h2 style="margin-top:10px">See your new homepage before you pay anything</h2><p class="sub" style="margin:0">Send us your current website. Within two working days we send back a redesigned homepage for your business, with your services, your photos and a booking button. If you like it, we finish the site. If not, you've lost nothing.</p></div>
-<div style="text-align:center"><a class="btn" href="mailto:amitbakale@gmail.com?subject=Free%20homepage%20preview&body=My%20website%3A%20">Request my free preview</a></div>
+<div class="card result">
+<span style="font-weight:700;color:#f0abfc">Bookings slipping away each month</span>
+<div class="big" id="out">$1,386</div>
+<p id="outtxt">That's about 17 bookings a month. An AI receptionist answers every one of them, day or night, from <b id="cost">$49</b> a month.</p>
+<p style="margin-top:18px"><a class="btn" href="#preview">Stop missing bookings →</a></p>
+</div>
 </div></div></section>
 
 <section id="how"><div class="wrap">
-<h2>How we work</h2>
+<h2>How it works</h2>
 <p class="sub">Simple, fixed-price and fast.</p>
-<div class="grid steps">
-<div class="card"><h3>15-minute call or email</h3><p>You tell us what takes up your team's time and where customers drop off.</p></div>
-<div class="card"><h3>Fixed quote</h3><p>A one-page scope with price and delivery date. 50% to start, 50% on handover.</p></div>
-<div class="card"><h3>Build and preview</h3><p>You see progress as we go and request changes before anything goes live.</p></div>
-<div class="card"><h3>Handover</h3><p>Everything runs on your accounts, with a short video on how to use it. Optional monthly care.</p></div>
+<div class="grid4 steps">
+<div class="card reveal"><h3>Free preview</h3><p>Send your website or Google listing. Within two working days you get a homepage made for your business.</p></div>
+<div class="card reveal"><h3>Fixed quote</h3><p>A one-page scope with price and delivery date. No hourly billing, no surprises.</p></div>
+<div class="card reveal"><h3>Build &amp; review</h3><p>You see progress as we go and ask for changes before anything goes live.</p></div>
+<div class="card reveal"><h3>Live + 3 months care</h3><p>Everything runs on your accounts, with a short how-to video and 3 months of fixes and changes included.</p></div>
 </div></div></section>
 
-<section id="pricing"><div class="wrap">
+<section id="pricing" class="alt"><div class="wrap">
 <h2>Pricing</h2>
-<p class="sub">Prices in USD; UK and EU clients pay the same numbers in GBP or EUR. Every one-time build includes <b style="color:var(--ink)">3 months of free care</b>: fixes, small changes and support. After that, keep it going monthly or yearly (2 months free), or simply run it yourself. Prefer to pay once? A website is $399 one-time.</p>
-<div class="grid">
-<div class="card feat"><span class="tag">Most popular</span><h3>Website on subscription</h3><div class="price">$49<small>/month</small></div><p>$99 setup · live in about 7 days</p><ul><li>Up to 6 pages, mobile-first</li><li>Booking and contact built in</li><li>Hosting, security and updates included</li><li>Up to 1 hour of changes every month</li><li>Monthly visitors and enquiries report</li></ul></div>
-<div class="card"><h3>AI receptionist</h3><div class="price">$299 <small>+ $49/mo</small></div><p>Live in about 5 days</p><ul><li>24/7 chat, WhatsApp and SMS</li><li>Trained on your services and prices</li><li>Books appointments</li><li>Missed-call text-back</li></ul></div>
-<div class="card"><h3>Automation</h3><div class="price">from $199</div><p>Live in 3-5 days</p><ul><li>Enquiries into your CRM</li><li>Quotes, invoices, reminders</li><li>Review requests and follow-ups</li><li>Weekly summary report</li></ul></div>
-<div class="card"><h3>Custom app</h3><div class="price">from $990</div><p>2-4 weeks</p><ul><li>Client portals and dashboards</li><li>Booking systems</li><li>Android and iOS apps</li><li>Internal tools</li></ul></div>
+<p class="sub">Clear, fixed prices. UK and EU clients pay the same numbers in GBP or EUR. Every one-time build includes <b style="color:var(--ink)">3 months of free care</b>; after that keep it going monthly or yearly (2 months free), or simply run it yourself.</p>
+<div class="cur" id="pcur"><button class="on" data-c="$">USD</button><button data-c="£">GBP</button><button data-c="€">EUR</button></div>
+<div class="prices">
+<div class="card pop"><span class="pill">Most popular</span><h3>Website on subscription</h3><div class="price"><span class="c">$</span>49<small>/month</small></div><p style="color:var(--mute)"><span class="c">$</span>99 setup · live in ~7 days</p><ul><li>Up to 6 pages, mobile-first</li><li>Booking and contact built in</li><li>Hosting, security, updates</li><li>Monthly changes included</li><li>Monthly enquiries report</li></ul></div>
+<div class="card"><h3>Website + AI receptionist</h3><div class="price"><span class="c">$</span>99<small>/month</small></div><p style="color:var(--mute)"><span class="c">$</span>199 setup · live in ~10 days</p><ul><li>Everything in the website plan</li><li>24/7 chat, WhatsApp and SMS</li><li>Books appointments</li><li>Missed-call text-back</li></ul></div>
+<div class="card"><h3>Automation</h3><div class="price"><small>from </small><span class="c">$</span>199</div><p style="color:var(--mute)">One-time · 3–5 days</p><ul><li>Enquiries into your CRM</li><li>Quotes, invoices, reminders</li><li>Review requests &amp; follow-ups</li><li>Weekly summary</li></ul></div>
+<div class="card"><h3>Custom app</h3><div class="price"><small>from </small><span class="c">$</span>990</div><p style="color:var(--mute)">One-time · 2–4 weeks</p><ul><li>Client portals &amp; dashboards</li><li>Booking systems</li><li>Android &amp; iOS apps</li><li>Internal tools</li></ul></div>
+</div>
+<p class="note">Prefer to pay once? A website is <span class="c">$</span>399 one-time, including 3 months of care. Subscriptions have a 3-month minimum, then month-to-month or yearly.</p>
+</div></section>
+
+<section id="preview"><div class="wrap">
+<div class="form">
+<div><span class="eyebrow">Free · no obligation</span><h2 style="margin-top:14px">See your new homepage before you pay anything</h2><p class="sub" style="margin:0">Tell us where to find your business. Within two working days we send back a homepage made for you, with your services and a booking button. Like it? We make it live. Don't? You've lost nothing.</p></div>
+<form id="pf">
+<input id="f1" placeholder="Business name" required>
+<input id="f2" placeholder="Your website or Google listing link">
+<input id="f3" type="email" placeholder="Your email" required>
+<select id="f4"><option>What do you need most?</option><option>New website</option><option>Online booking</option><option>AI receptionist</option><option>Automation</option><option>Custom app</option></select>
+<textarea id="f5" placeholder="Anything else? (optional)"></textarea>
+<button class="btn" type="submit" style="width:100%;justify-content:center">Send me my free preview →</button>
+<p class="note" style="margin-top:10px">This opens your email app with the details filled in. Or write to <a href="mailto:amitbakale@gmail.com" style="color:#f0abfc">amitbakale@gmail.com</a>.</p>
+</form>
 </div></div></section>
 
-<section id="faq"><div class="wrap">
+<section id="faq" class="alt"><div class="wrap">
 <h2>Questions</h2>
-<details><summary>Where are you based?</summary><p>Pipwise Labs is run by Amit from Pune, India, working with clients in the US, UK, Ireland and Europe. We overlap with UK and European working hours every day and with US mornings, and we schedule calls at a time that suits you.</p></details>
+<p class="sub">Straight answers.</p>
+<details><summary>Where are you based?</summary><p>Pipwise Labs is run by Amit from Pune, India, working with clients in the US, UK, Ireland and Europe. We overlap with UK and European working hours every day and with US mornings, and schedule calls at a time that suits you.</p></details>
 <details><summary>Will I own the website and the AI assistant?</summary><p>Yes. Everything is set up on your accounts (domain, hosting, WhatsApp, calendar). You can keep using it even if you stop working with us.</p></details>
-<details><summary>Do AI receptionists make mistakes?</summary><p>They answer only from the information you approve, and hand anything they're unsure about, or anything involving payment or medical or legal advice, straight to your team.</p></details>
-<details><summary>What happens after the first 3 months?</summary><p>Every one-time build comes with 3 months of free care. After that you choose: monthly care, a yearly plan with 2 months free, or nothing at all. Your website or app keeps running on your own accounts either way; only updates and support stop.</p></details>
-<details><summary>What does the monthly fee cover?</summary><p>For the AI receptionist it covers the AI usage, hosting, monitoring and updates when your services or prices change. Care plans for websites and automations are optional.</p></details>
-<details><summary>How fast can you start?</summary><p>Usually within a week of the deposit. The free homepage preview takes one to two working days.</p></details>
+<details><summary>Do AI receptionists make mistakes?</summary><p>They answer only from the information you approve, and hand anything they're unsure about, or anything involving payments or medical or legal advice, straight to your team.</p></details>
+<details><summary>What happens after the first 3 months?</summary><p>You choose: monthly care, a yearly plan with 2 months free, or nothing at all. Your website or app keeps running on your own accounts either way; only updates and support stop.</p></details>
+<details><summary>How fast can you start?</summary><p>Usually within a week of saying yes. The free homepage preview takes one to two working days.</p></details>
+<div class="side-offer" style="margin-top:28px"><div><b>Run a paid trading community?</b><div style="color:var(--mute);font-size:15px">We also automate Telegram and Discord groups: joins, payments, renewals and signal posting.</div></div><a class="btn ghost sm" href="trading.html">See trading automation →</a></div>
 </div></section>
 
-<section class="contact"><div class="wrap">
-<h2>Tell us what's slowing your business down</h2>
-<p class="sub" style="margin:0 auto 26px">Send your website link and one sentence about what you'd like to fix. You'll get a reply within one working day.</p>
-<a class="btn" href="mailto:amitbakale@gmail.com?subject=Project%20enquiry">Email amitbakale@gmail.com</a>
-</div></section>
+<footer><div class="wrap"><span>© 2026 Pipwise Labs · Websites, booking and AI receptionists for local businesses</span><span><a href="#work">Work</a> · <a href="#pricing">Pricing</a> · <a href="#preview">Free preview</a> · <a href="mailto:amitbakale@gmail.com">amitbakale@gmail.com</a></span></div></footer>
 
-<footer><div class="wrap">© 2026 Pipwise Labs · Websites, apps and AI agents for small businesses · <a href="trading.html">Trading channel automation</a></div></footer>
+<script>
+(function(){
+// work filters
+var fb=document.querySelectorAll('#filters button'),cards=document.querySelectorAll('#work-grid .proj');
+fb.forEach(function(b){b.addEventListener('click',function(){fb.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var f=b.dataset.f;cards.forEach(function(c){c.style.display=(f==='all'||c.dataset.c.split(' ').indexOf(f)>-1)?'':'none'})})});
+// currency toggles
+function curGroup(id,fn){var bs=document.querySelectorAll('#'+id+' button');bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.classList.remove('on')});b.classList.add('on');fn(b.dataset.c)})})}
+curGroup('pcur',function(c){document.querySelectorAll('#pricing .c').forEach(function(e){e.textContent=c})});
+var cc='$';curGroup('ccur',function(c){cc=c;calc()});
+// calculator
+var r1=document.getElementById('r1'),r2=document.getElementById('r2'),r3=document.getElementById('r3');
+function fmt(n){return cc+Math.round(n).toLocaleString('en-US')}
+function calc(){var miss=+r1.value,share=+r2.value/100,val=+r3.value;var perMonth=miss*4.33*share;
+document.getElementById('v1').textContent=miss;document.getElementById('v2').textContent=r2.value+'%';document.getElementById('v3').textContent=fmt(val);
+document.getElementById('out').textContent=fmt(perMonth*val);
+document.getElementById('outtxt').innerHTML="That's about "+Math.round(perMonth)+" bookings a month. An AI receptionist answers every one of them, day or night, from <b>"+cc+"49</b> a month."}
+[r1,r2,r3].forEach(function(r){r.addEventListener('input',calc)});calc();
+// preview form -> email
+document.getElementById('pf').addEventListener('submit',function(e){e.preventDefault();
+var v=function(i){return document.getElementById(i).value.trim()};
+var body='Business: '+v('f1')+'\nWebsite / listing: '+v('f2')+'\nMy email: '+v('f3')+'\nNeed: '+v('f4')+'\n\n'+v('f5');
+location.href='mailto:amitbakale@gmail.com?subject='+encodeURIComponent('Free homepage preview: '+v('f1'))+'&body='+encodeURIComponent(body)});
+// reveal on scroll
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12}):null;
+document.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+})();
+</script>
 </body>
 </html>
