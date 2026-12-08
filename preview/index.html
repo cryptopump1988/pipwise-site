@@ -156,6 +156,12 @@ const B={
  'hairlist':{n:'Hairlist Barbers',t:'Manchester',k:'barber',ph:'Walk-ins welcome',em:'adekanmbiadekanmbi5@gmail.com',addr:'Manchester'},
  'magica-maids':{n:'Magica Maids',t:'Dublin',k:'cleaning',ph:'',em:'admin@magicamaids.com',addr:'Dublin'},
  'theory-test-explained':{n:'Theory Test Explained',t:'Sevenoaks',k:'tutor',ph:'0800 118 5032',em:'team@theorytestexplained.co.uk',addr:'Sevenoaks, Kent'},
+ 'smile-studio':{n:'Smile Studio Dental',t:'Dublin',k:'dental',ph:'01 555 0142',em:'hello@smilestudio.example',addr:'Dublin',demo:1},
+ 'harbour-physio':{n:'Harbour Physio',t:'Galway',k:'physio',ph:'091 555 018',em:'book@harbourphysio.example',addr:'Galway',demo:1},
+ 'fade-factory':{n:'Fade Factory Barbers',t:'Manchester',k:'barber',ph:'0161 555 0199',em:'hi@fadefactory.example',addr:'Manchester',cur:'£',demo:1},
+ 'green-light':{n:'Green Light Driving School',t:'Leeds',k:'driving',ph:'0113 555 0170',em:'lessons@greenlight.example',addr:'Leeds',cur:'£',demo:1},
+ 'sparkle-co':{n:'Sparkle & Co Cleaning',t:'Cork',k:'cleaning',ph:'021 555 0133',em:'quotes@sparkleco.example',addr:'Cork',demo:1},
+ 'bright-minds':{n:'Bright Minds Tutoring',t:'Austin, TX',k:'tutor',ph:'(512) 555-0110',em:'hello@brightminds.example',addr:'Austin, TX',cur:'$',demo:1},
  'indian-ripple':{n:'Indian Ripple Dental',t:'Beavercreek, Ohio',k:'dental',ph:'(937) 427-1749',em:'frontdesk@indianrippledental.com',addr:'Beavercreek, OH'}
 };
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -174,13 +180,13 @@ function render(){
   if(!b){
     $('site').style.display='none';const L=$('land');L.style.display='block';
     const nm={physio:'Physiotherapy',driving:'Driving school',barber:'Barbershop',cleaning:'Cleaning',tutor:'Tuition',dental:'Dental'};
-    L.innerHTML='<div style="max-width:760px;margin:0 auto;padding:clamp(28px,6vw,64px) max(5vw,16px)"><h1 style="font-size:clamp(34px,6vw,48px);margin-bottom:12px">Pipwise Labs previews</h1><p style="color:#5b6773;margin:0 0 24px">Each local business we contact gets a free homepage preview made just for them. Pick one to open it.</p><div style="display:grid;gap:10px">'+Object.entries(B).map(([s,x])=>'<a href="#'+s+'" style="display:flex;justify-content:space-between;gap:12px;align-items:center;background:#fff;border:1px solid #e6e2da;border-radius:14px;padding:14px 16px;text-decoration:none;min-height:44px"><span><b style="display:block">'+esc(x.n)+'</b><span style="color:#5b6773;font-size:14px">'+esc(nm[x.k])+(x.t?' · '+esc(x.t):'')+'</span></span><span style="color:#0f6e6e;font-weight:600;white-space:nowrap">Open →</span></a>').join('')+'</div><p style="color:#5b6773;font-size:13px;margin-top:22px">Pipwise Labs builds websites, online booking and AI assistants for small businesses.</p></div>';
+    L.innerHTML='<div style="max-width:760px;margin:0 auto;padding:clamp(28px,6vw,64px) max(5vw,16px)"><h1 style="font-size:clamp(34px,6vw,48px);margin-bottom:12px">Pipwise Labs previews</h1><p style="color:#5b6773;margin:0 0 24px">Each local business we contact gets a free homepage preview made just for them. Pick one to open it.</p><div style="display:grid;gap:10px">'+Object.entries(B).filter(([s,x])=>!x.demo).map(([s,x])=>'<a href="#'+s+'" style="display:flex;justify-content:space-between;gap:12px;align-items:center;background:#fff;border:1px solid #e6e2da;border-radius:14px;padding:14px 16px;text-decoration:none;min-height:44px"><span><b style="display:block">'+esc(x.n)+'</b><span style="color:#5b6773;font-size:14px">'+esc(nm[x.k])+(x.t?' · '+esc(x.t):'')+'</span></span><span style="color:#0f6e6e;font-weight:600;white-space:nowrap">Open →</span></a>').join('')+'</div><p style="color:#5b6773;font-size:13px;margin-top:22px">Pipwise Labs builds websites, online booking and AI assistants for small businesses.</p></div>';
     document.title='Pipwise Labs previews';window.scrollTo(0,0);return}
   $('land').style.display='none';$('site').style.display='block';window.scrollTo(0,0);
   const k=N[b.k],cur=b.cur||null,r=document.documentElement.style;
   r.setProperty('--a',k.a);r.setProperty('--a2',k.a2);r.setProperty('--acc',k.acc);
   document.title=b.n+' · Preview';
-  $('ribbon').innerHTML='Free homepage preview made for <b>'+esc(b.n)+'</b> by Pipwise Labs. Not live yet.';
+  $('ribbon').innerHTML=b.demo?'Sample website built by <b>Pipwise Labs</b> · Demo business, try the booking below':'Free homepage preview made for <b>'+esc(b.n)+'</b> by Pipwise Labs. Not live yet.';
   $('brand').textContent=b.n;$('kicker').textContent=k.kick+(b.t?' · '+b.t:'');
   $('h1').textContent=k.h(b.n);$('lede').textContent=k.lede(b.t);
   $('facts').innerHTML=k.facts.map(f=>'<span class="fact">'+esc(f)+'</span>').join('');
@@ -196,7 +202,7 @@ function render(){
   $('steps').innerHTML=k.steps.map(s=>'<div class="step"><b>'+esc(s[0])+'</b><span>'+esc(s[1])+'</span></div>').join('');
   $('cdetails').innerHTML=(b.ph?'<p><b>Phone:</b> '+esc(b.ph)+'</p>':'')+(b.em?'<p><b>Email:</b> '+esc(b.em)+'</p>':'')+(b.addr?'<p><b>Find us:</b> '+esc(b.addr)+'</p>':'')+'<p style="margin-top:14px"><a class="btn" href="#" onclick="go(\'book\');return false">Book online</a></p>';
   $('chat').innerHTML=k.chat.map(c=>'<div class="m'+(c[1]?'':' me')+'">'+esc(c[0])+'</div>').join('');
-  $('foot').innerHTML='© '+new Date().getFullYear()+' '+esc(b.n)+' · Website, booking and assistant by Pipwise Labs. This is a preview: prices and services shown are examples.';
+  $('foot').innerHTML='© '+new Date().getFullYear()+' '+esc(b.n)+' · Website, booking and assistant by Pipwise Labs. '+(b.demo?'Demo business: name, contacts and prices are examples.':'This is a preview: prices and services shown are examples.');
   $('done').style.display='none';
 }
 document.addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;e.preventDefault();c.parentElement.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on')});
