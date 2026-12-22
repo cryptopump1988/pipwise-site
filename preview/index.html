@@ -160,6 +160,10 @@ const N={
   svc:[['Roof repair','Slipped or broken tiles, leaks and storm damage.','same week','from €150'],['Flat roof','GRP and felt flat roofs, replaced or repaired.','1-2 days','Quote'],['Full re-roof','Strip, felt, batten and re-tile with a written guarantee.','varies','Quote'],['Chimneys & leadwork','Repointing, flashing and lead repairs.','1 day','from €250']],
   steps:[['Send a photo','Tell us what is wrong and add a picture if you can.'],['Free quote','We inspect and give you a clear fixed price.'],['Job done','Booked in, finished, and the site left clean.']],
   chat:[['I have a leak after the storm. Can someone look?',0],['Yes. Send a photo and your postcode and we can usually inspect within 48 hours. Is Wednesday OK?',1],['Wednesday morning please',0],['Booked for Wednesday morning. We will text when we are on the way.',1]],scene:'roofing'},
+ electrical:{a:'#1f3a5f',a2:'#eef3f9',acc:'#f5b301',kick:'Electrician',h:n=>`Safe, certified electrical work from ${n}`,lede:t=>`Rewires, fuse boards, EV chargers and safety certificates${t?' in '+t:''}. Send a photo for a quick quote or book a visit online.`,facts:['Fully certified','Photo quotes in hours','Fixed prices before we start'],
+  svc:[['Electrical safety check (EICR)','Full inspection with certificate for landlords and homeowners.','2-3 hours','from £150'],['New fuse board','Consumer unit upgrade with RCD protection.','1 day','from £450'],['EV charger install','Home charger supplied and fitted.','half day','from £799'],['Repairs and sockets','Faults, lighting, sockets and switches.','varies','from £60']],
+  steps:[['Send a photo','Show us the job and tell us what you need.'],['Get a fixed price','A clear quote, usually the same day.'],['Book your visit','Pick a slot that suits you online.']],
+  chat:[['Can you quote for a new fuse board?',0],['Yes. Send a photo of your current board and I will give you a fixed price today.',1],['Sent',0],['Thanks. It is £450 fitted. Thursday morning is free, shall I book it?',1]],scene:'heating'},
  heating:{a:'#0d4f8b',a2:'#e8f0f9',acc:'#ff7a3d',kick:'Heating & plumbing',h:n=>`Warm homes, serviced boilers, with ${n}`,lede:t=>`Boiler servicing, repairs and new installations${t?' in '+t:''}. Book your annual service online and get a reminder each year.`,facts:['Annual service reminders','Breakdown call-outs','New boiler quotes'],
   svc:[['Annual boiler service','Full safety check and service, with certificate.','1 hour','from €80'],['Boiler repair','Diagnosis and repair of faults and breakdowns.','varies','from €95'],['New boiler','Supplied and fitted with manufacturer warranty.','1-2 days','Quote'],['Plumbing jobs','Radiators, leaks, taps and valves.','varies','from €70/hr']],
   steps:[['Pick a slot','Choose a day that suits you for your service.'],['We visit','An engineer arrives on time and does the job properly.'],['Stay reminded','We remind you when next year\'s service is due.']],
@@ -190,6 +194,15 @@ const N={
   chat:[['Are you taking new patients?',0],['Yes, we welcome new patients. Would you like to book a check-up and clean?',1],['Next week please',0],['Tuesday 9:30 AM is open. Shall I book it?',1]],scene:'dental'}
 };
 const B={
+ 'summit-roofing':{n:'Summit Roofing',t:'Leeds',k:'roofing',ph:'',em:'',addr:'Leeds',cur:'£'},
+ 'warmflow-heating':{n:'Warmflow Plumbing & Heating',t:'Bristol',k:'heating',ph:'',em:'',addr:'Bristol',cur:'£'},
+ 'brightspark-electrical':{n:'Brightspark Electrical',t:'Cardiff',k:'electrical',ph:'',em:'',addr:'Cardiff',cur:'£'},
+ 'oakline-trees':{n:'Oakline Tree Care',t:'Guildford',k:'trees',ph:'',em:'',addr:'Guildford',cur:'£'},
+ 'greenway-gardens':{n:'Greenway Gardens',t:'Cork',k:'gardening',ph:'',em:'',addr:'Cork'},
+ 'crystal-windows':{n:'Crystal Clear Windows',t:'Bristol',k:'windows',ph:'',em:'',addr:'Bristol',cur:'£'},
+ 'glow-beauty':{n:'Glow Beauty Studio',t:'Galway',k:'beauty',ph:'',em:'',addr:'Galway'},
+ 'happy-paws':{n:'Happy Paws Grooming',t:'Leeds',k:'grooming',ph:'',em:'',addr:'Leeds',cur:'£'},
+ 'shine-valeting':{n:'Shine Mobile Valeting',t:'Manchester',k:'valeting',ph:'',em:'',addr:'Manchester',cur:'£'},
  'portobello':{n:'Portobello Physiotherapy',t:'Dublin 8',k:'physio',ph:'',em:'info@portobellophysio.ie',addr:'Portobello, Dublin 8'},
  'living-health':{n:'Living Health Physiotherapy',t:'Mitchelstown',k:'physio',ph:'025 52050',em:'physiotherapy@livinghealth.ie',addr:'Mitchelstown, Co. Cork'},
  'bansda':{n:'Bansda Physiotherapy',t:'Clontarf',k:'physio',ph:'WhatsApp 087 219 6938',em:'bansdaphysio.ie@gmail.com',addr:'Clontarf, Dublin 3'},
