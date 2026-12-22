@@ -4,71 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Business intelligence dashboards · Pipwise Labs</title>
-<meta name="description" content="Live business dashboards for online stores, clinic groups, restaurants and agencies, with a monthly analyst report. From $249 setup + $49/month.">
-<meta property="og:title" content="Pipwise Labs · Your whole business on one screen">
-<meta property="og:description" content="Sample BI dashboards: online store, clinic group, restaurant group and agency client report.">
+<meta name="description" content="Live business dashboards for online stores, clinic groups, restaurants and agencies, with a monthly analyst report. Free health check; from $249 setup + $49/month.">
+<meta property="og:title" content="Business intelligence dashboards · Pipwise Labs">
+<meta property="og:description" content="Live business dashboards for online stores, clinic groups, restaurants and agencies, with a monthly analyst report. Free health check; from $249 setup + $49/month.">
 <meta property="og:url" content="https://pipwise.store/bi/">
-<style>
-:root{--bg:#0B0E11;--p1:#14181E;--p2:#1C2128;--ln:#2B3139;--ink:#EAECEF;--mu:#A0A7B1;--mu2:#848E9C;--ac:#F5B83D;--up:#0ECB81;--dn:#F6465D;--s2:#5B8DEF}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);font:15px/1.55 "IBM Plex Sans",Inter,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
-a{color:var(--ac);text-decoration:none}
-.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
-header{border-bottom:1px solid #1E242C}
-header .wrap{height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--ink)}
-.logo i{width:30px;height:30px;border-radius:8px;background:var(--ac);color:#0B0E11;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-weight:700}
-.btn{display:inline-block;background:var(--ac);color:#0B0E11;font-weight:600;padding:11px 20px;border-radius:8px}
-.btn.gh{background:transparent;color:var(--ink);border:1px solid var(--ln)}
-.hero{padding-top:64px;padding-bottom:32px}
-.kick{font:500 12px ui-monospace,Menlo,monospace;letter-spacing:2px;color:var(--ac)}
-h1{font-size:clamp(32px,4.4vw,50px);line-height:1.08;letter-spacing:-.8px;margin:14px 0}
-.lead{color:var(--mu);font-size:18px;max-width:720px}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:34px 0 18px}
-.tabs button{background:transparent;color:var(--mu);border:1px solid var(--ln);border-radius:8px;padding:10px 16px;font:600 14px inherit;font-family:inherit;cursor:pointer;min-height:44px}
-.tabs button[aria-selected=true]{background:var(--ink);color:#0B0E11;border-color:var(--ink)}
-.dash{background:#0F1317;border:1px solid #1E242C;border-radius:18px;padding:22px}
-.dh{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
-.dh h2{font-size:20px}.dh span{color:var(--mu2);font-size:13px}
-.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:12px}
-.k{background:var(--p1);border:1px solid var(--ln);border-radius:12px;padding:16px}
-.k small{color:var(--mu2);font-size:12.5px}.k b{display:block;font-size:24px;margin:2px 0}.k em{font-style:normal;font-size:12.5px}
-.up{color:var(--up)}.dn{color:var(--dn)}
-.grid2{display:grid;grid-template-columns:1.5fr 1fr;gap:12px;margin-bottom:12px}
-.card{background:var(--p1);border:1px solid var(--ln);border-radius:12px;padding:16px;min-width:0}
-.card h3{font-size:14px;color:var(--mu);font-weight:600;margin-bottom:10px;display:flex;justify-content:space-between;gap:8px}
-.card h3 i{font-style:normal;font-size:12px;color:var(--mu2);font-weight:400}
-svg{display:block;width:100%;height:auto}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th{color:var(--mu2);font-weight:500;text-align:left;padding:8px 6px;border-bottom:1px solid var(--ln)}
-td{padding:9px 6px;border-bottom:1px solid #20262E}
-td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
-.note{background:var(--p2);border:1px solid #3A4350;border-left:0;border-radius:12px;padding:18px}
-.note h3{color:var(--ac)}
-.note ul{padding-left:18px;color:#D5D9DE}.note li{margin:6px 0}
-.disc{color:#6B7480;font-size:12.5px;margin-top:12px}
-.leg{display:flex;gap:14px;font-size:12px;color:var(--mu2);margin-top:8px}.leg b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
-section{padding:64px 0}
-.pk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.pk div{background:var(--p1);border:1px solid var(--ln);border-radius:14px;padding:22px}
-.pk h4{font-size:17px}.pk .pr{font-size:24px;font-weight:700;color:var(--ac);margin:6px 0}.pk p{color:var(--mu);font-size:14px}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:s}
-.steps div{border-top:2px solid var(--ac);padding-top:14px;color:var(--mu)}
-.steps b{display:block;color:var(--ink);margin-bottom:4px}
-h2.sec{font-size:clamp(26px,3vw,36px);margin-bottom:22px;letter-spacing:-.5px}
-.cta{background:var(--p1);border:1px solid var(--ln);border-radius:18px;padding:36px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-footer{border-top:1px solid #1E242C;padding:26px 0;text-align:center;color:#6B7480;font-size:14px}
-@media(max-width:900px){.kpis,.pk,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:1fr}}
-@media(max-width:520px){.pk,.steps{grid-template-columns:1fr}.dash{padding:14px}header nav{display:none}}
-</style>
+<meta property="og:image" content="https://pipwise.store/img/ai-receptionist.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308090B'/%3E%3Cpath d='M20 46V18h13a9 9 0 0 1 0 18H20' fill='none' stroke='%23F2F2F0' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M40 46 50 18' stroke='%234D7CFF' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=2">
 </head>
 <body>
-<header><div class="wrap"><a class="logo" href="/"><i>P</i>Pipwise Labs</a><nav><a class="btn" href="#start">Free health-check dashboard</a></nav></div></header>
-
-<div class="wrap hero">
-<p class="kick">BUSINESS INTELLIGENCE</p>
-<h1>Your whole business on one screen.</h1>
-<p class="lead">We connect your store, booking system, ads and accounts into one live dashboard, and an analyst writes you a short report every month: what changed, why, and what to do next. Pick a sample below.</p>
+<header class="top"><div class="wrap">
+<a class="brand" href="/">pipwise<span>/</span>labs</a>
+<nav class="nav" id="nav" aria-label="Main"><a href="/build/">Websites & apps</a><a href="/ai/">AI & automation</a><a href="/growth/">Growth</a><a href="/bi/" aria-current="page">Data & BI</a><a href="/agencies/">Agencies</a><a href="/#work">Work</a></nav>
+<a class="pill" href="/#preview">Free preview ↗</a>
+<button class="navbtn" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</div></header>
+<main><section class="ph"><div class="wrap">
+<p class="crumb"><a href="/">Home</a> / Data &amp; BI</p>
+<h1>Your whole business <span style="color:var(--ac)">on one screen.</span></h1><p class="lead">We connect your store, booking system, ads and accounts into one live dashboard, and an analyst writes you a short report every month: what changed, why, and what to do next.</p><div class="btns"><a class="btn" href="#start">Get a free health-check dashboard</a><a class="btn ghost" href="#samples">Explore the samples ↓</a></div>
+</div></section>
+<section id="samples"><div class="wrap">
+<h2 class="sec">Sample dashboards</h2><p class="sub">Pick a business type. Every dashboard ends with an analyst note: the three things worth acting on.</p>
 <div class="tabs" role="tablist" id="tabs">
 <button role="tab" aria-selected="true" data-d="store">Online store</button>
 <button role="tab" aria-selected="false" data-d="clinic">Clinic group</button>
@@ -77,89 +35,40 @@ footer{border-top:1px solid #1E242C;padding:26px 0;text-align:center;color:#6B74
 </div>
 <div class="dash" id="dash" role="tabpanel"></div>
 <p class="disc">Sample data for illustration only. Your dashboard uses your own live numbers.</p>
-</div>
-
-<section style="background:#0F1317;border-top:1px solid #1E242C;border-bottom:1px solid #1E242C"><div class="wrap">
+</div></section>
+<section class="line"><div class="wrap">
 <h2 class="sec">Packages</h2>
 <div class="pk">
-<div><h4>Free health check</h4><div class="pr">$0</div><p>Send one export (sales, bookings or ads). We send back a one-page dashboard with three things worth fixing.</p></div>
-<div><h4>BI Starter</h4><div class="pr">$249 <small style="font-size:14px;color:var(--mu2)">+ $49/mo</small></div><p>One live dashboard, up to 3 data sources, weekly email summary.</p></div>
-<div><h4>BI Growth</h4><div class="pr">$599 <small style="font-size:14px;color:var(--mu2)">+ $149/mo</small></div><p>Up to 6 sources, several locations, targets and alerts, monthly written analyst report.</p></div>
-<div><h4>Analyst on call</h4><div class="pr">$1,500 <small style="font-size:14px;color:var(--mu2)">+ $399/mo</small></div><p>Data warehouse, forecasts, custom reports and a monthly review call.</p></div>
+<div class="card"><h3>Free health check</h3><p>Send one export (sales, bookings or ads). Get back a one-page dashboard with three things worth fixing.</p><div class="pr">$0</div></div>
+<div class="card"><h3>BI Starter</h3><p>One live dashboard, up to 3 data sources, weekly email summary.</p><div class="pr">$249 <small>+ $49/mo</small></div></div>
+<div class="card"><h3>BI Growth</h3><p>Up to 6 sources, several locations, targets and alerts, monthly written analyst report.</p><div class="pr">$599 <small>+ $149/mo</small></div></div>
+<div class="card"><h3>Analyst on call</h3><p>Data warehouse, forecasts, custom reports and a monthly review call.</p><div class="pr">$1,500 <small>+ $399/mo</small></div></div>
 </div>
-<p class="disc">Agencies: white-label client dashboards at $179 + $29/mo per client. 3 months of care included on every build. You keep ownership of all data and accounts.</p>
+<p class="note">Agencies: white-label client dashboards at $179 + $29/mo per client (<a href="/agencies/" style="color:var(--ac2)">wholesale list</a>). 3 months of care included. You keep ownership of all data and dashboards.</p>
 </div></section>
-
-<section><div class="wrap">
+<section class="line"><div class="wrap"><div class="cards">
+<div class="card"><h3>Lead lists &amp; data</h3><p>Verified business lead lists for agencies and B2B firms: name, niche, town, website, public email, phone and reviews, delivered in Excel or Google Sheets.</p><div class="pr">$99 <small>per 1,000 leads</small></div><p class="note">Optional monthly refresh $79.</p></div>
+<div class="card"><h3>Tools we connect</h3><ul><li>Shopify, WooCommerce, Stripe, Square</li><li>Google Ads, Meta Ads, Google Analytics 4</li><li>Booking systems and Google Sheets</li><li>Xero and QuickBooks</li></ul><p class="note">Built on your own Looker Studio or Power BI, with view-only access. We never change anything in your accounts.</p></div>
+</div></div></section>
+<section class="line"><div class="wrap">
 <h2 class="sec">How it works</h2>
 <div class="steps">
-<div><b>1 · Short intake</b>Tell us your goals and which tools you use: Shopify, Stripe, Square, Google Ads, Meta, booking systems, Xero, QuickBooks, Google Sheets.</div>
-<div><b>2 · View-only access</b>You share read-only access. We never change anything in your accounts.</div>
-<div><b>3 · Built in 5-7 days</b>Your dashboard refreshes automatically, on your own Google Looker Studio or Power BI.</div>
-<div><b>4 · Monthly report</b>A one-page summary from an analyst: the numbers that moved and what to do about them.</div>
-</div>
-</div></section>
-
-<section id="start" style="padding-top:0"><div class="wrap"><div class="cta">
-<div><h2 style="font-size:28px;margin-bottom:6px">Get a free health-check dashboard</h2><p style="color:var(--mu)">Email us one export of your sales, bookings or ad results. You'll have a one-page dashboard back within two working days.</p></div>
-<a class="btn" href="mailto:amitbakale@gmail.com?subject=Free%20health-check%20dashboard">Email us your export</a>
+<div><b>1 · Short intake</b>Your goals and which tools you use.</div>
+<div><b>2 · View-only access</b>You share read-only access to your tools.</div>
+<div><b>3 · Built in 5–7 days</b>Refreshes automatically, on your own account.</div>
+<div><b>4 · Monthly report</b>A one-page note from an analyst on what moved and what to do.</div>
 </div></div></section>
-
-<footer><div class="wrap">© 2026 Pipwise Labs · <a href="/">Websites, apps, AI and business intelligence</a></div></footer>
-
-<script>
-(function(){
-var W=['W1','W2','W3','W4','W5','W6','W7','W8','W9','W10','W11','W12'];
-var D={
-store:{t:'Northfield Outdoor · online store',p:'Last 12 weeks · updated daily',
- k:[['Revenue','$48,210','▲ 12.4% vs prior 12 wks',1],['Orders','1,034','▲ 9.0%',1],['Avg order value','$46.60','▲ 3.1%',1],['Ad cost per order','$6.40','▼ 3.2% (better)',1]],
- l:{n:'Weekly revenue ($)',a:[3100,3300,3250,3600,3550,3900,3800,4200,4300,4500,4700,5010],b:[2900,2950,3000,3100,3050,3200,3150,3300,3350,3400,3450,3500],la:'This year',lb:'Last year'},
- bar:{n:'Profit by category ($)',x:['Jackets','Boots','Packs','Tents','Accessories'],v:[6200,4800,3900,2100,1700]},
- tb:{h:['Product','Units','Revenue','Margin'],r:[['Trail jacket','212','$12,720','41%'],['Hiking boot','168','$11,760','36%'],['35L pack','151','$7,550','44%'],['2-person tent','37','$5,180','29%']]},
- note:['Revenue is up 12.4%, driven by jackets (cold snap in weeks 9-12).','Tents earn the lowest margin (29%) but take 18% of ad spend: move budget to packs.','41% of customers bought again within 90 days; a win-back email to the other 59% is the cheapest growth lever.']},
-clinic:{t:'Riverside Physio · 3 clinics',p:'Last 12 weeks · updated daily',
- k:[['Appointments','2,418','▲ 7.6%',1],['Utilisation','82%','▲ 4 pts',1],['No-show rate','6.1%','▼ 1.8 pts (better)',1],['New patients','312','▲ 11.0%',1]],
- l:{n:'Weekly appointments',a:[180,188,192,196,201,198,205,207,210,214,212,215],b:[176,180,178,184,186,185,190,188,192,194,193,196],la:'This year',lb:'Last year'},
- bar:{n:'Utilisation by clinic (%)',x:['Kilkenny','Carlow','Waterford'],v:[88,81,74]},
- tb:{h:['Clinician','Sessions','Rebook rate','Rating'],r:[['Clinician A','412','72%','4.9'],['Clinician B','388','68%','4.8'],['Clinician C','351','61%','4.7'],['Clinician D','296','58%','4.9']]},
- note:['Waterford runs at 74% utilisation: Tuesday and Thursday afternoons are the gap.','No-shows fell from 7.9% to 6.1% since deposits went live at booking.','Rebooking after the first session is the biggest lever: every 5 points adds about 40 appointments a month.']},
-rest:{t:'Harbour Kitchen · 4 restaurants',p:'Last 12 weeks · updated daily',
- k:[['Sales','$186,400','▲ 5.2%',1],['Covers','9,870','▲ 3.9%',1],['Avg spend per cover','$18.90','▲ 1.3%',1],['Food cost','31.8%','▲ 1.1 pts (worse)',0]],
- l:{n:'Weekly sales ($)',a:[14200,14800,15100,15000,15600,15900,15400,16100,16300,16600,16800,16900],b:[14000,14300,14500,14600,14800,15000,14900,15200,15300,15500,15600,15700],la:'This year',lb:'Last year'},
- bar:{n:'Sales by site ($k)',x:['Quay St','Market Sq','Station Rd','Old Town'],v:[58,49,44,35]},
- tb:{h:['Dish','Sold','Sales','Food cost'],r:[['Fish & chips','2,140','$34,240','28%'],['Smash burger','1,860','$27,900','33%'],['Seafood chowder','1,210','$14,520','38%'],['Steak frites','640','$15,360','41%']]},
- note:['Food cost rose 1.1 points, mostly from the chowder and steak (38% and 41%).','Old Town sells 40% less than Quay St on the same menu; weekday lunch is the gap.','Delivery orders grew 18% but carry 30% platform fees: push direct online ordering.']},
-agency:{t:'Client report · Bright Dental (prepared by your agency)',p:'Last 12 weeks · white-label',
- k:[['Leads','486','▲ 21.0%',1],['Cost per lead','$14.20','▼ 9.5% (better)',1],['Booked consults','173','▲ 16.0%',1],['Return on ad spend','4.6x','▲ 0.7x',1]],
- l:{n:'Weekly leads',a:[30,32,35,34,38,40,39,42,44,45,47,50],b:[26,27,28,29,30,31,30,32,33,34,35,36],la:'This period',lb:'Previous period'},
- bar:{n:'Leads by channel',x:['Google Ads','Meta','Organic','Referral'],v:[212,138,94,42]},
- tb:{h:['Campaign','Spend','Leads','Cost/lead'],r:[['Implants · search','$2,410','126','$19.13'],['Whitening · Meta','$1,380','118','$11.69'],['Emergency · search','$1,120','86','$13.02'],['Brand · search','$310','64','$4.84']]},
- note:['Leads up 21% with 9.5% lower cost per lead after the landing page change in week 6.','Implants bring the most valuable leads despite the highest cost per lead: keep budget.','Organic leads (94) are growing; two local blog posts a month would compound this.']}
-};
-function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function fmt(v){return v>=1000?(v/1000).toFixed(v>=10000?0:1)+'k':v}
-function line(o){var w=640,h=220,pl=44,pb=26,pt=10,all=o.a.concat(o.b),mx=Math.max.apply(0,all)*1.05,mn=Math.min.apply(0,all)*.9;
- function X(i){return pl+i*(w-pl-10)/(o.a.length-1)}function Y(v){return pt+(h-pt-pb)*(1-(v-mn)/(mx-mn))}
- var g='';for(var t=0;t<=3;t++){var v=mn+(mx-mn)*t/3,y=Y(v);g+='<line x1="'+pl+'" x2="'+w+'" y1="'+y+'" y2="'+y+'" stroke="#232A33"/><text x="'+(pl-8)+'" y="'+(y+4)+'" fill="#848E9C" font-size="11" text-anchor="end">'+fmt(Math.round(v))+'</text>'}
- W.forEach(function(l,i){if(i%2==0)g+='<text x="'+X(i)+'" y="'+(h-6)+'" fill="#848E9C" font-size="11" text-anchor="middle">'+l+'</text>'});
- var pa=o.a.map(function(v,i){return X(i)+','+Y(v)}).join(' '),pb2=o.b.map(function(v,i){return X(i)+','+Y(v)}).join(' ');
- var area='M'+X(0)+','+(h-pb)+' L'+pa.split(' ').join(' L')+' L'+X(o.a.length-1)+','+(h-pb)+'Z';
- return '<svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="'+esc(o.n)+'">'+g+'<path d="'+area+'" fill="rgba(245,184,61,.10)"/><polyline points="'+pb2+'" fill="none" stroke="#5B8DEF" stroke-width="2" stroke-dasharray="5 4"/><polyline points="'+pa+'" fill="none" stroke="#F5B83D" stroke-width="2.5"/></svg><div class="leg"><span><b style="background:#F5B83D"></b>'+esc(o.la)+'</span><span><b style="background:#5B8DEF"></b>'+esc(o.lb)+'</span></div>'}
-function bars(o){var w=420,rh=34,h=o.x.length*rh+6,mx=Math.max.apply(0,o.v),lw=96,s='';
- o.x.forEach(function(l,i){var bw=(w-lw-56)*o.v[i]/mx,y=i*rh+4;s+='<text x="0" y="'+(y+18)+'" fill="#A0A7B1" font-size="12.5">'+esc(l)+'</text><rect x="'+lw+'" y="'+(y+5)+'" width="'+bw+'" height="18" rx="4" fill="'+(i==0?'#F5B83D':'#3A4350')+'"/><text x="'+(lw+bw+8)+'" y="'+(y+18)+'" fill="#EAECEF" font-size="12.5">'+o.v[i].toLocaleString('en-US')+'</text>'});
- return '<svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="'+esc(o.n)+'">'+s+'</svg>'}
-function render(id){var d=D[id],h='<div class="dh"><h2>'+esc(d.t)+'</h2><span>'+esc(d.p)+'</span></div><div class="kpis">';
- d.k.forEach(function(k){h+='<div class="k"><small>'+esc(k[0])+'</small><b>'+esc(k[1])+'</b><em class="'+(k[3]?'up':'dn')+'">'+esc(k[2])+'</em></div>'});
- h+='</div><div class="grid2"><div class="card"><h3>'+esc(d.l.n)+'<i>12 weeks</i></h3>'+line(d.l)+'</div><div class="card"><h3>'+esc(d.bar.n)+'</h3>'+bars(d.bar)+'</div></div><div class="grid2"><div class="card" style="overflow-x:auto"><h3>Top lines</h3><table><thead><tr>';
- d.tb.h.forEach(function(c,i){h+='<th'+(i?' class="n"':'')+'>'+esc(c)+'</th>'});h+='</tr></thead><tbody>';
- d.tb.r.forEach(function(r){h+='<tr>'+r.map(function(c,i){return '<td'+(i?' class="n"':'')+'>'+esc(c)+'</td>'}).join('')+'</tr>'});
- h+='</tbody></table></div><div class="card note"><h3>Analyst note</h3><ul>'+d.note.map(function(n){return '<li>'+esc(n)+'</li>'}).join('')+'</ul></div></div>';
- document.getElementById('dash').innerHTML=h}
-var tb=document.querySelectorAll('#tabs button');
-tb.forEach(function(b){b.addEventListener('click',function(){tb.forEach(function(x){x.setAttribute('aria-selected','false')});b.setAttribute('aria-selected','true');render(b.dataset.d);try{history.replaceState(null,'','#'+b.dataset.d)}catch(e){}})});
-var start=(location.hash||'').slice(1);if(!D[start])start='store';
-tb.forEach(function(b){b.setAttribute('aria-selected',b.dataset.d===start?'true':'false')});render(start);
-})();
-</script>
+<section id="start" class="cta line"><div class="wrap">
+<h2>Free health check.</h2>
+<p class="lead" style="margin:0 auto">Email us one export of your sales, bookings or ad results. You'll have a one-page dashboard back within two working days.</p>
+<div class="btns" style="justify-content:center"><a class="btn" href="mailto:amitbakale@gmail.com?subject=Free%20health-check%20dashboard">Email us your export</a></div>
+</div></section>
+<link rel="stylesheet" href="/assets/bi.css?v=2">
+<script src="/assets/bi.js?v=2"></script>
+</main><footer class="ft"><div class="wrap">
+<span>© 2026 Pipwise Labs · Websites, apps, AI, growth and business intelligence · US · UK · Ireland · Europe · UAE</span>
+<nav aria-label="Footer"><a href="/build/">Websites &amp; apps</a><a href="/ai/">AI &amp; automation</a><a href="/growth/">Growth</a><a href="/bi/">Data &amp; BI</a><a href="/agencies/">Agencies</a><a href="/trading.html">Trading communities</a><a href="mailto:amitbakale@gmail.com">amitbakale@gmail.com</a></nav>
+</div></footer>
+<script src="/assets/site.js?v=2"></script>
 </body>
 </html>

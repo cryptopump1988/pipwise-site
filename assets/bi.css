@@ -1,0 +1,26 @@
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.tabs button{background:transparent;color:var(--mu);border:1px solid var(--ln2);border-radius:999px;padding:10px 18px;font:600 14.5px inherit;font-family:inherit;cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dash{background:#0E1014;border:1px solid var(--ln);border-radius:22px;padding:22px}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.dh h2{font-size:21px;letter-spacing:-.01em}.dh span{color:var(--mu2);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:12px}
+.k{background:var(--panel);border:1px solid var(--ln);border-radius:14px;padding:16px}
+.k small{color:var(--mu2);font-size:12.5px}.k b{display:block;font-size:24px;margin:2px 0;letter-spacing:-.02em}.k em{font-style:normal;font-size:12.5px}
+.dash .up{color:var(--up)}.dash .dn{color:#FF7A7A}
+.grid2{display:grid;grid-template-columns:1.5fr 1fr;gap:12px;margin-bottom:12px}
+.cardx{background:var(--panel);border:1px solid var(--ln);border-radius:14px;padding:16px;min-width:0}
+.cardx h3{font-size:14px;color:var(--mu);font-weight:600;margin-bottom:10px;display:flex;justify-content:space-between;gap:8px}
+.cardx h3 i{font-style:normal;font-size:12px;color:var(--mu2);font-weight:400}
+.dash svg{display:block;width:100%;height:auto}
+.dash table{width:100%;border-collapse:collapse;font-size:14px}
+.dash th{color:var(--mu2);font-weight:500;text-align:left;padding:8px 6px;border-bottom:1px solid var(--ln2)}
+.dash td{padding:9px 6px;border-bottom:1px solid var(--ln)}
+.dash td.n,.dash th.n{text-align:right;font-variant-numeric:tabular-nums}
+.notex{background:#161922;border-color:var(--ln2)}
+.notex h3{color:var(--ac2)}.notex ul{padding-left:18px;color:#D5D9DE}.notex li{margin:6px 0}
+.leg{display:flex;gap:14px;font-size:12px;color:var(--mu2);margin-top:8px}.leg b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.disc{color:var(--mu2);font-size:12.5px;margin-top:12px}
+.pk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:900px){.kpis,.pk{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:1fr}}
+@media(max-width:520px){.dash{padding:14px}.pk{grid-template-columns:1fr}}
