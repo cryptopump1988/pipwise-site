@@ -111,6 +111,7 @@ def page(path, title, desc, body):
 
 # ---------------- HOME ----------------
 home = f"""
+<link rel="stylesheet" href="/assets/hero3d.css?v=1">
 <section class="hero"><div class="wrap">
 <div class="tx">
 <p class="kick">Digital · AI · Data studio</p>
@@ -118,12 +119,8 @@ home = f"""
 <p class="lead" style="margin-top:30px">Websites, apps, AI phone agents, automations, Google reviews and business dashboards for clinics, trades, salons, agencies and online stores. Live in about a week, with three months of care on every build.</p>
 <div class="btns"><a class="btn" href="#preview">Get a free homepage preview</a><a class="btn ghost" href="#work">See live demos ↓</a></div>
 </div>
-<div class="vis"><div class="ring" aria-hidden="true">
-<span style="transform:rotateY(0deg) translateZ(var(--r))">Websites</span><span style="transform:rotateY(45deg) translateZ(var(--r))">AI phone agent</span>
-<span style="transform:rotateY(90deg) translateZ(var(--r))">Online booking</span><span style="transform:rotateY(135deg) translateZ(var(--r))">Dashboards</span>
-<span style="transform:rotateY(180deg) translateZ(var(--r))">Google reviews</span><span style="transform:rotateY(225deg) translateZ(var(--r))">Mobile apps</span>
-<span style="transform:rotateY(270deg) translateZ(var(--r))">Automation</span><span style="transform:rotateY(315deg) translateZ(var(--r))">Local SEO</span>
-</div></div>
+<div class="vis"><div class="stage" id="stage" aria-hidden="true"><div class="spin" id="spin"></div></div>
+<div class="capn"><button type="button" id="hprev" aria-label="Previous service"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4 6 9l5 5"/></svg></button><a id="hcap" href="/build/">Websites</a><button type="button" id="hnext" aria-label="Next service"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 4 5 5-5 5"/></svg></button></div></div>
 </div>
 <div class="wrap"><div class="stats">
 <div><b>~7 days</b><span>brief to live</span></div><div><b>3 months</b><span>care included</span></div>
@@ -160,6 +157,7 @@ home = f"""
 <details><summary>Where are your clients?</summary><p>We work with businesses in the US, UK, Ireland, Europe and the UAE, remotely, by email, WhatsApp or video call.</p></details>
 </div></section>
 {preview_form()}
+<script src="/assets/hero3d.js?v=1"></script>
 """
 page("/", "Pipwise Labs · Websites, AI phone agents, reviews and dashboards for local businesses",
      "Websites, online booking, AI phone agents, automations, Google reviews, SEO and business dashboards for clinics, trades, salons, agencies and online stores. Free homepage preview, live in about a week.", home)
